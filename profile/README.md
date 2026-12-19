@@ -1,4 +1,4 @@
-### ❄️ BorealSound
+### BorealSound
 
 **Atmospheric & Experimental Audio Software**
 
