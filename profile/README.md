@@ -1,19 +1,34 @@
-# BorealSound (BorealStudio)
+# BorealSound — Independent Audio Software Studio
 
-### *Tactile Audio Tools for Atmospheric Sound Design*
+Official web portal and catalog of **[BorealSound](https://borealsound.github.io/)**, an independent audio software studio founded by **[Yan Siniauski](https://theyatree.github.io/)**.
 
-Independent DSP lab and audio software studio founded by **[Yan Siniauski (Синявский Ян)](https://theyatree.github.io/)**. We craft lightweight, zero-clutter **VST3 & AU** plugins for **Windows and macOS** built around organic character, physical inertia, and texture.
-
----
-
-### Released Plugins
-
-* **[SLOAM](https://borealsound.github.io/SLOAM/)** — Free real-time variable-speed (`0.25x–2.00x`), pitch, and physical tape inertia processor with an `AIR` low-pass filter and instant `FREEZE` brake.
-* **[Velvet](https://borealsound.github.io/Velvet/)** — Free stereo magnetic tape degradation processor featuring asymmetric saturation, dual-LFO `Wow & Flutter`, stochastic `Tape Dropouts`, and dynamic hiss/crackle.
+We engineer lightweight, zero-allocation C++/JUCE audio plugins for Windows (64-bit VST3) and macOS (Universal VST3 & Audio Unit)—built for immediate sound shaping without visual clutter, DRM, or registration walls.
 
 ---
 
-### Links & Hub
+## Freeware Release Lineup
 
-* **Official Studio Portal:** [borealsound.github.io](https://borealsound.github.io/)
-* **Founder & Developer:** [Yan Siniauski](https://theyatree.github.io/)
+### 1. [SLOAM](https://borealsound.github.io/SLOAM/) — Real-Time Tape Inertia & Variable Speed (`VST3`)
+Continuous playback speed and pitch manipulation (`0.25x` to `2.00x`) with exponential reel-to-reel acceleration/braking inertia, an `AIR` low-pass filter, and an instant tape-stop `FREEZE` brake.
+* **Product Showcase:** https://github.io
+* **GitHub Releases:** https://github.com
+
+### 2. [Velvet](https://borealsound.github.io/Velvet/) — Stereo Tape Degradation & Stochastic Dropouts (`VST3 / AU`)
+Analog magnetic tape coloration featuring asymmetric `tanh` saturation, dual-LFO Wow & Flutter pitch drift, randomized tape dropouts, and envelope-following pink hiss.
+* **Product Showcase:** https://github.io
+* **GitHub Releases:** https://github.com
+
+### 3. [Larfert](https://borealsound.github.io/Larfert/) — Granular Grain Wash & Ambient Freeze (`VST3 / AU`)
+24-voice Hann-windowed granular reverb and ambient cloud processor with 4-stage stereo all-pass diffusion, bi-directional octave shimmer (`±1 octave`), variable `0.5s – 15s` decay, and real-time buffer `FREEZE`.
+* **Product Showcase:** https://github.io
+* **GitHub Releases:** https://github.com
+
+---
+
+## Official Links & Verification
+
+* **Studio Portal:** https://borealsound.github.io/
+* **Developer Website:** https://theyatree.github.io/
+* **GitHub Organization:** https://github.com/BorealSound
+* **Developer GitHub:** https://github.com/theyatree
+* **ORCID:** https://orcid.org/my-orcid?orcid=0009-0002-9327-5080
