@@ -10,18 +10,12 @@ We engineer lightweight, zero-allocation C++/JUCE audio plugins for Windows (64-
 
 ### 1. [SLOAM](https://borealsound.github.io/SLOAM/) — Real-Time Tape Inertia & Variable Speed (`VST3`)
 Continuous playback speed and pitch manipulation (`0.25x` to `2.00x`) with exponential reel-to-reel acceleration/braking inertia, an `AIR` low-pass filter, and an instant tape-stop `FREEZE` brake.
-* **Product Showcase:** https://github.io
-* **GitHub Releases:** https://github.com
 
 ### 2. [Velvet](https://borealsound.github.io/Velvet/) — Stereo Tape Degradation & Stochastic Dropouts (`VST3 / AU`)
 Analog magnetic tape coloration featuring asymmetric `tanh` saturation, dual-LFO Wow & Flutter pitch drift, randomized tape dropouts, and envelope-following pink hiss.
-* **Product Showcase:** https://github.io
-* **GitHub Releases:** https://github.com
 
 ### 3. [Larfert](https://borealsound.github.io/Larfert/) — Granular Grain Wash & Ambient Freeze (`VST3 / AU`)
 24-voice Hann-windowed granular reverb and ambient cloud processor with 4-stage stereo all-pass diffusion, bi-directional octave shimmer (`±1 octave`), variable `0.5s – 15s` decay, and real-time buffer `FREEZE`.
-* **Product Showcase:** https://github.io
-* **GitHub Releases:** https://github.com
 
 ---
 
