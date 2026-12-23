@@ -17,6 +17,10 @@ Analog magnetic tape coloration featuring asymmetric `tanh` saturation, dual-LFO
 ### 3. [Larfert](https://borealsound.github.io/Larfert/) — Granular Grain Wash & Ambient Freeze (`VST3 / AU`)
 24-voice Hann-windowed granular reverb and ambient cloud processor with 4-stage stereo all-pass diffusion, bi-directional octave shimmer (`±1 octave`), variable `0.5s – 15s` decay, and real-time buffer `FREEZE`.
 
+
+### 4. [Clyft](https://borealsound.github.io/Clyft/) — Zero-Latency 32-Band Spectral Unmasker (`VST3 / AU`)
+Psychoacoustic dynamic frequency carver using 32 Bark-spaced IIR peaking filters (`32 Hz – 17.5 kHz`) to clear space for vocals, kicks, and leads in real time without FFT latency or mix pumping. Features an interactive 60 FPS spectral display, `Auto Makeup`, `Mid/Side` carving, and `Delta Listen`.
+
 ---
 
 ## Official Links & Verification
