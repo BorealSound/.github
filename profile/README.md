@@ -21,6 +21,9 @@ Analog magnetic tape coloration featuring asymmetric `tanh` saturation, dual-LFO
 ### 4. [Clyft](https://borealsound.github.io/Clyft/) — Zero-Latency 32-Band Spectral Unmasker (`VST3 / AU`)
 Psychoacoustic dynamic frequency carver using 32 Bark-spaced IIR peaking filters (`32 Hz – 17.5 kHz`) to clear space for vocals, kicks, and leads in real time without FFT latency or mix pumping. Features an interactive 60 FPS spectral display, `Auto Makeup`, `Mid/Side` carving, and `Delta Listen`.
 
+### 5. [CAUSALITY](https://borealsound.github.io/CAUSALITY/) — Dark Cinematic Multi-FX & Sub-Harmonic Void Processor (`VST3 / AU`)
+Dark cinematic multi-effects, sub-harmonic saturator, and abyssal space processor inspired by Berserk and the Eclipse. Built around a single central macro dial paired with switchable voicing modes (`Iron`), `Sub Punch`, `Tone`, `Void`, `Space`, `Output`, and `Mix`.
+
 ---
 
 ## Official Links & Verification
